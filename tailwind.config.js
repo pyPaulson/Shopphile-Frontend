@@ -24,6 +24,7 @@ module.exports = {
         },
         accent: {
           100: "#FFFBFF",
+          200: "#F7EFE7",
         },
         white: {
           100: "#FFFFFF",

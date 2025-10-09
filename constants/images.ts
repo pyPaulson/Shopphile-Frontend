@@ -24,6 +24,7 @@ import pin from "@/assets/images/pin.png";
 import sports from "@/assets/images/sports.png";
 import verify from "@/assets/images/verify.png";
 import women from "@/assets/images/women.png";
+import avatar from "@/assets/images/Avatar.png"
 
 export default {
   onboarding1,
@@ -52,4 +53,5 @@ export default {
   congrats,
   pin,
   password,
+  avatar
 };

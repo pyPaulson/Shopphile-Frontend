@@ -17,13 +17,13 @@ const TabsLayout = () => {
           source={icon}
           tintColor={focused ? "#F8BD20" : "#666876"}
           resizeMode="contain"
-          className="size-6"
+          className="size-5"
         />
         <Text
           className={`${
             focused
-              ? "text-primary-100"
-              : "text-neutral-500 font-lato text-md w-full text-center mt-1"
+              ? "text-primary-100 w-full text-xs mt-1"
+              : "text-neutral-500 font-lato text-xs w-full text-center mt-1"
           }`}
         >
           {title}
