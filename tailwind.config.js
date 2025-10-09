@@ -25,6 +25,9 @@ module.exports = {
         accent: {
           100: "#FFFBFF",
         },
+        white: {
+          100: "#FFFFFF",
+        },
         black: {
           DEFAULT: "#000000",
           100: "#8C8E98",
@@ -41,7 +44,14 @@ module.exports = {
           200: "#456642",
           300: "#C6EDBE",
         },
-        neutral: "#625E57",
+        neutral: {
+          100: "#F7EFE7",
+          200: "#CCC5BD",
+          300: "#B1AAA2",
+          400: "#B1AAA2",
+          500: "#969088",
+          600: "#625E57",
+        },
         danger: "#BA1A1A",
       },
     },
